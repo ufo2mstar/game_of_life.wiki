@@ -18,24 +18,25 @@ Showing current state:
 .  x  .  .  
 .  x  .  .  
 .  x  .  .  
-Itr: 1
+Itr: 1  
 .  .  .  .  
 x  x  x  .  
 .  .  .  .  
-Itr: 2
+Itr: 2  
 .  x  .  .  
 .  x  .  .  
 .  x  .  .  
-Itr: 3
+Itr: 3  
 .  .  .  .  
 x  x  x  .  
 .  .  .  .  
-Itr: 4
+Itr: 4  
 .  x  .  .  
 .  x  .  .  
 .  x  .  .  
-Itr: 5
+Itr: 5  
 .  .  .  .  
 x  x  x  .  
-.  .  .  .  
+.  .  .  .   
+
 End of game: after 5 cycles
