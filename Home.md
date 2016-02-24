@@ -1,5 +1,5 @@
 ##Welcome to the game_of_life wiki!
-here is the Actual [wiki][]
+here is the Actual [wiki][https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life]
 ===
 
 Some Samples!
@@ -10,14 +10,15 @@ Life Size (3 rows, 4 cols).. ['x' are alive , '.' are dead]This is the init setu
 0  1  0  
 
 Result:
-Showing current state:
+Showing current state:  
 .  x  .  .  
 .  x  .  .  
 .  x  .  .  
-Showing current state:
+Showing current state:  
 .  x  .  .  
 .  x  .  .  
 .  x  .  .  
+
 Itr: 1  
 .  .  .  .  
 x  x  x  .  
