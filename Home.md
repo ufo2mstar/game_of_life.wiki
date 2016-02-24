@@ -1,15 +1,17 @@
 ##Welcome to the game_of_life wiki!
-here is the Actual [wiki][https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life]
+here is the [Actual Wiki](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life)
 ===
 
 Some Samples!
 1. Sample 1
-Life Size (3 rows, 4 cols).. ['x' are alive , '.' are dead]This is the init setup:
+Life Size (3 rows, 4 cols).. ['x' are alive , '.' are dead]
+
+This is the init setup:  
 0  1  0  
 0  1  0  
 0  1  0  
 
-Result:
+Result:  
 Showing current state:  
 .  x  .  .  
 .  x  .  .  
